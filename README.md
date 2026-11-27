@@ -22,7 +22,7 @@ chmod +x sysinfo.sh log_report.sh
 
 **Sample Output:**
 ```text
-<!-- ========================================
+========================================
 System Information Report
 ========================================
 Hostname       : THEARYANPC
@@ -46,7 +46,7 @@ root         244  0.0  0.4 123460 32648 ?        Ssl  11:09   0:00 /usr/bin/pyth
 root         161  0.0  0.3  44096 29612 ?        Ss   11:09   0:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
 root         527  0.0  0.2 340156 22348 ?        Ssl  11:10   0:00 /usr/libexec/packagekitd
 
-Saved report to: /home/aryan/devops-assignments/assignment-1-linux-git/sysinfo_2026-11-27.log -->
+Saved report to: /home/aryan/devops-assignments/assignment-1-linux-git/sysinfo_2026-11-27.log
 ```
 
 ### 2. Log Report Script
@@ -61,7 +61,7 @@ Testing missing argument (usage message):
 
 **Sample Output:**
 ```text
-<!-- ========================================
+========================================
 Log Analysis Report: sample_access.log
 ========================================
 Total Requests : 10
@@ -71,12 +71,12 @@ Top 3 IP Addresses:
   192.168.1.10       4 requests
   10.0.0.5           3 requests
   172.16.0.22        2 requests
-======================================== -->
+========================================
 ```
 
 ## Bonus: Hourly Cron Job
 To run `sysinfo.sh` every hour and log to a date-named file, open your crontab with `crontab -e` and add:
 
 ```cron
-0 * * * * /absolute/path/to/assignment-1-linux-git/sysinfo.sh >/dev/null 2>&1
+0 * * * * /home/aryan/devops-assignments/assignment-1-linux-git/sysinfo.sh >/dev/null 2>&1
 ```
