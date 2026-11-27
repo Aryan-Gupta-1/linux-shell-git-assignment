@@ -1,0 +1,2 @@
+# Ignore generated daily sysinfo logs
+sysinfo_*.log
